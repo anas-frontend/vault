@@ -1,16 +1,42 @@
-# React + Vite
+# LinkVault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React app built with Vite and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+    npm install
+    npm run dev
 
-## React Compiler
+## Libraries
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- react-router-dom: routing between the auth pages through a shared AuthLayout
+- axios: requests to the backend API
+- zustand: global state such as the user and the theme
+- formik: form state management in the auth forms
+- yup: form validation schemas
+- tailwindcss: styling, with design tokens in src/styles/index.css
+- react-icons: icons used in the interface
+- @fontsource-variable/geist: main app font
 
-## Expanding the ESLint configuration
+## Pages
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- /login
+- /register
+- /forgot-password
+- /verify-otp
+- /reset-password
+
+## Structure
+
+    src/
+      assets/       static files
+      components/   ui and common reusable components
+      constants/    route paths
+      hooks/        custom hooks
+      layouts/      AuthLayout
+      pages/auth/   auth pages
+      routes/       router config
+      services/     axios calls
+      store/        zustand stores
+      styles/       global css and design tokens
+      utils/        helpers
