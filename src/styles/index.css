@@ -5,7 +5,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 @theme inline {
-  --font-sans: "Geist Variable", sans-serif;
+  --font-sans: var(--vault-font-sans);
   --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --color-vault-primary: var(--vault-primary);
@@ -33,7 +33,9 @@
   --color-vault-btn-primary: var(--vault-btn-primary-bg);
   --color-vault-btn-primary-fg: var(--vault-btn-primary-fg);
   --color-vault-btn-secondary: var(--vault-btn-secondary-bg);
+  --color-vault-btn-secondary-fg: var(--vault-btn-secondary-fg);
   --color-vault-btn-oauth: var(--vault-btn-oauth-bg);
+  --color-vault-btn-oauth-fg: var(--vault-btn-oauth-fg);
 
   --color-vault-pill: var(--vault-pill-bg);
   --color-vault-pill-fg: var(--vault-pill-fg);
@@ -43,6 +45,7 @@
   --color-vault-favorite-tint: var(--vault-favorite-tint);
   --color-vault-favorite-empty: var(--vault-favorite-empty);
   --color-vault-destructive: var(--vault-destructive);
+  --color-vault-success: var(--vault-success);
 
   --radius-vault-xs: var(--vault-radius-xs);
   --radius-vault-sm: var(--vault-radius-sm);
@@ -61,14 +64,27 @@
   --text-vault-base: var(--vault-font-size-base);
   --text-vault-lg: var(--vault-font-size-lg);
   --text-vault-2xl: var(--vault-font-size-2xl);
-}
 
-:root {
-  color-scheme: light;
-}
+  --font-weight-vault-normal: var(--vault-font-weight-normal);
+  --font-weight-vault-medium: var(--vault-font-weight-medium);
+  --font-weight-vault-semibold: var(--vault-font-weight-semibold);
+  --font-weight-vault-black: var(--vault-font-weight-black);
 
-.dark {
-  color-scheme: dark;
+  --leading-vault-xs: var(--vault-leading-xs);
+  --leading-vault-sm: var(--vault-leading-sm);
+  --leading-vault-base: var(--vault-leading-base);
+  --leading-vault-lg: var(--vault-leading-lg);
+  --leading-vault-2xl: var(--vault-leading-2xl);
+
+  --spacing-vault-xs: var(--vault-space-xs);
+  --spacing-vault-sm: var(--vault-space-sm);
+  --spacing-vault-md: var(--vault-space-md);
+  --spacing-vault-lg: var(--vault-space-lg);
+  --spacing-vault-xl: var(--vault-space-xl);
+  --spacing-vault-card: var(--vault-space-card);
+  --spacing-vault-section: var(--vault-space-section);
+
+  --container-vault-auth: var(--vault-container-auth);
 }
 
 @layer base {
@@ -78,6 +94,8 @@
 }
 
 :root {
+  color-scheme: light;
+
   --vault-primary: #51A2FF;
   --vault-primary-light: #8EC5FF;
   --vault-primary-muted: #EEF4FF;
@@ -115,6 +133,7 @@
   --vault-favorite-tint: #FFFBEB;
   --vault-favorite-empty: #CAD5E2;
   --vault-destructive: #EF4444;
+  --vault-success: #00BC7D;
 
   --vault-radius-xs: 3px;
   --vault-radius-sm: 6px;
@@ -147,9 +166,21 @@
   --vault-leading-base: 1.5rem;
   --vault-leading-lg: 1.75rem;
   --vault-leading-2xl: 2.25rem;
+
+  --vault-space-xs: 0.25rem;
+  --vault-space-sm: 0.5rem;
+  --vault-space-md: 1rem;
+  --vault-space-lg: 1.5rem;
+  --vault-space-xl: 2.5rem;
+  --vault-space-card: 1.25rem;
+  --vault-space-section: 2rem;
+
+  --vault-container-auth: 28rem;
 }
 
 .dark {
+  color-scheme: dark;
+
   --vault-bg: #020618;
   --vault-surface: #0F172B;
   --vault-surface-raised: #162456;
